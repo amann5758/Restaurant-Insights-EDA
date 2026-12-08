@@ -1,0 +1,61 @@
+Rows: 9551, Columns: 21
+Missing values:
+ Cuisines    9
+dtype: int64 
+
+============================================================ 
+TASK 1: TOP CUISINES
+============================================================
+              Restaurants  Percentage (%)
+Cuisine                                  
+North Indian         3960           41.46
+Chinese              2733           28.61
+Fast Food            1986           20.79 
+(Percentage is out of all 9551 restaurants; a restaurant can serve several cuisines.)
+
+============================================================ 
+TASK 2: CITY ANALYSIS
+============================================================
+City with most restaurants: New Delhi (5473)
+
+Highest avg rating (all cities):
+                   Restaurants  Avg_Rating
+City                                     
+Inner City                  2        4.90
+Quezon City                 1        4.80
+Makati City                 2        4.65
+Pasig City                  3        4.63
+Mandaluyong City            4        4.62
+
+Highest avg rating (cities with >= 20 restaurants, more reliable):
+                 Restaurants  Avg_Rating
+City                                   
+London                   20        4.54
+Orlando                  20        4.47
+Rest of Hawaii           20        4.41
+Tampa Bay                20        4.41
+Bangalore                20        4.38
+============================================================ 
+TASK 3: PRICE RANGE DISTRIBUTION
+============================================================
+             Restaurants  Percentage (%)
+Price range                             
+1                   4444           46.53
+2                   3113           32.59
+3                   1408           14.74
+4                    586            6.14 
+
+============================================================ 
+TASK 4: ONLINE DELIVERY
+============================================================
+Offer online delivery: 2451 restaurants = 25.66%
+Average rating by online delivery:
+ Has Online delivery
+No     2.465
+Yes    3.249
+Name: Aggregate rating, dtype: float64
+Same, excluding unrated (0) restaurants:
+ Has Online delivery
+No     3.467
+Yes    3.381
+Name: Aggregate rating, dtype: float64
